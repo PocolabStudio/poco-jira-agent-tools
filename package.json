@@ -1,0 +1,32 @@
+{
+  "name": "@pocolab/jira-agent-tools",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Universal MCP server and install CLI for managing a local Jira Server instance with agent tools.",
+  "bin": {
+    "jira-agent-tools": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "setup": "npm run build && node dist/index.js install"
+  },
+  "files": [
+    "dist",
+    "codex-skill",
+    "config",
+    "README.md"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

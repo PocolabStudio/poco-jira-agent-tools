@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "poco-jira": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@pocolab/jira-agent-tools",
+        "mcp"
+      ]
+    }
+  }
+}
